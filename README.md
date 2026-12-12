@@ -1,117 +1,77 @@
 
-# Hi, I'm Viswabharathi 👋
+# Hey, I'm Viswabharathi 👋
 
-**Software Engineering | Backend & Distributed Systems | Cloud Infrastructure | Agentic AI**
+I enjoy building reliable backend systems, exploring distributed architectures, and solving engineering problems at the intersection of cloud infrastructure, databases, and agentic AI.
 
-I'm a Computer Science master's candidate at the University of Southern California (USC), focused on building reliable backend services, distributed systems, cloud-native applications, and AI-powered engineering tools.
+I'm particularly interested in system design, fault tolerance, concurrency, database internals, and performance optimization.
 
-Previously, I worked at Schneider Electric, gaining professional experience in enterprise production infrastructure, system troubleshooting, and operational reliability.
+## 🚧 Currently Building
 
-I'm particularly interested in the intersection of distributed systems, database engineering, cloud infrastructure, and agentic AI.
+### [QueryPilot](https://github.com/Viswabharathi-K-A/QueryPilot)
 
----
+An agentic database optimization system designed to investigate PostgreSQL workloads, identify performance bottlenecks, and recommend evidence-backed optimizations.
 
-## 🚀 Currently Building
+The goal is to combine AI-driven investigation with controlled experimentation and deterministic safety guarantees.
 
-### [QueryPilot — Agentic Database Optimization System](https://github.com/Viswabharathi-K-A/QueryPilot)
+**Core areas:**
+- Database workload analysis and query plan inspection
+- Agentic investigation and performance diagnosis
+- Isolated index experimentation
+- Performance benchmarking and trade-off analysis
+- Human-in-the-loop approval and safe execution
 
-An AI-assisted PostgreSQL optimization system designed to investigate database workloads, identify performance bottlenecks, evaluate optimization strategies, and recommend evidence-backed improvements.
+**Stack:** Python · PostgreSQL · Docker · OpenAI API
 
-The project focuses on:
-
-- Database workload analysis and query execution plan inspection.
-- Agentic investigation and performance diagnosis.
-- Controlled index experimentation in isolated database environments.
-- Measuring query performance and optimization trade-offs.
-- Deterministic safety boundaries, restricted database permissions, and human approval for proposed changes.
-
-**Tech Stack:** Python, PostgreSQL, Docker, OpenAI API
-
-**Status:** Actively under development.
-
----
+*Actively under development.*
 
 ## Featured Projects
 
-### [Multi-Tenant GitHub Webhook Processing Platform](https://github.com/Viswabharathi-K-A/GitHub-Webhook-Processing-Platform)
+### [GitHub Webhook Processing Platform](https://github.com/Viswabharathi-K-A/GitHub-Webhook-Processing-Platform)
 
-An event-driven backend platform that securely ingests GitHub webhooks and delivers notifications to Slack through asynchronous processing.
+A multi-tenant, event-driven backend platform for reliable webhook ingestion and asynchronous delivery. Built around transactional outbox, idempotency, worker leases, retry mechanisms, and dead-letter queues. Deployed on AWS using Terraform.
 
-- Deployed on AWS ECS Fargate with Amazon SQS, RDS, and an HTTPS Application Load Balancer.
-- Implemented tenant isolation, HMAC signature verification, idempotent ingestion, and the transactional outbox pattern.
-- Designed fault-tolerant delivery using worker leases, exponential backoff, and dead-letter queues.
-- Automated infrastructure provisioning and integration testing.
+`Python` `FastAPI` `PostgreSQL` `AWS` `SQS` `Terraform`
 
-**Tech Stack:** Python, FastAPI, PostgreSQL, AWS, Terraform, Docker, GitHub Actions
+### [Distributed Key-Value Store](https://github.com/Viswabharathi-K-A/Distributed-Key-Value-Store)
 
-### [Distributed Key-Value Store with Raft Consensus](https://github.com/Viswabharathi-K-A/Distributed-Key-Value-Store)
+A distributed key-value store implementing Raft consensus, leader election, log replication, persistent state, and crash recovery across a three-node cluster.
 
-A three-node distributed key-value store implementing Raft consensus for coordinated state management and fault tolerance.
+`C++17` `gRPC` `Protocol Buffers` `Raft`
 
-- Implemented leader election, log replication, and gRPC communication.
-- Separated consensus logic from the application state machine.
-- Persisted consensus state and logs to support crash recovery.
+### [Real-Time Log Analytics Platform](https://github.com/Viswabharathi-K-A/Log-Analytics-Platform)
 
-**Tech Stack:** C++17, gRPC, Protocol Buffers, CMake, Linux
+A Kafka-based distributed log processing pipeline exploring asynchronous data ingestion, service decoupling, observability, and horizontal scaling.
 
-### [Kafka-Based Real-Time Log Analytics Platform](https://github.com/Viswabharathi-K-A/Log-Analytics-Platform)
-
-A distributed event-driven platform for ingesting, processing, storing, and monitoring application logs.
-
-- Decoupled log producers and consumers using Apache Kafka.
-- Instrumented throughput, error rates, and processing latency using Prometheus and Grafana.
-- Visualized over 11,000 events generated by simulated microservices.
-- Developed Kubernetes deployment and autoscaling configurations.
-
-**Tech Stack:** Python, Kafka, PostgreSQL, Redis, Docker, Kubernetes, Prometheus, Grafana
+`Python` `Kafka` `PostgreSQL` `Redis` `Kubernetes` `Prometheus` `Grafana`
 
 ### [Multi-Agent RAG Research Assistant](https://github.com/Viswabharathi-K-A/Multi-agent-rag-research-assistant)
 
-An AI-powered research assistant combining multi-agent orchestration, retrieval-augmented generation, and real-time response streaming.
+A multi-agent research assistant combining agent orchestration, retrieval-augmented generation, external tool integration, and real-time response streaming.
 
-- Built a supervisor-based architecture coordinating Research, Code, and Summary agents.
-- Implemented document retrieval using vector embeddings and ChromaDB.
-- Integrated external tools through the Model Context Protocol (MCP).
-- Improved RAGAS answer relevance from 0.717 to 0.894 on a 12-question evaluation.
+`Python` `LangGraph` `FastAPI` `React` `ChromaDB` `MCP`
 
-**Tech Stack:** Python, LangGraph, FastAPI, React, ChromaDB, MCP, Docker
+## Technologies I Work With
 
----
+**Languages**
 
-## Technical Stack
-
-### Programming Languages
 ![Languages](https://skillicons.dev/icons?i=python,cpp,js,bash)
 
-### Backend & Data Systems
+**Backend & Data Systems**
+
 ![Backend](https://skillicons.dev/icons?i=fastapi,postgres,redis,kafka)
 
-REST APIs · SQL · gRPC · Webhooks · Event-Driven Architecture
+**Cloud & Infrastructure**
 
-### Cloud & Infrastructure
 ![Cloud](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux)
 
-### Developer Tools & Observability
+**Developer Tools & Observability**
+
 ![Tools](https://skillicons.dev/icons?i=git,github,githubactions,prometheus,grafana)
 
-### AI Engineering
+**AI Systems**
 
-LangGraph · Agentic AI · RAG · MCP · ChromaDB · OpenAI API
+LangGraph · RAG · MCP · OpenAI API · ChromaDB
 
----
-
-## Education
-
-**University of Southern California**  
-M.S. in Computer Science | GPA: 3.81/4.0
-
-**Amrita Vishwa Vidyapeetham**  
-B.Tech. in Computer Science and Engineering | GPA: 9.15/10  
-Ranked 8th out of 400 students
-
----
-
-## Let's Connect
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viswabharathi-k-a-b797391a1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viswabharathika@gmail.com)
